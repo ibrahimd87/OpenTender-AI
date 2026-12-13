@@ -1,0 +1,98 @@
+{
+  "title": "توريد أجهزة ومعدات مكتبية",
+  "ref": "RFQ-2026-084",
+  "currency": "SAR",
+  "maxDays": 30,
+  "minWarranty": 24,
+  "budget": 150000,
+  "items": [
+    {
+      "name": "حاسب محمول",
+      "qty": 30
+    },
+    {
+      "name": "شاشة مكتبية",
+      "qty": 30
+    },
+    {
+      "name": "محطة توصيل",
+      "qty": 30
+    },
+    {
+      "name": "طابعة شبكية",
+      "qty": 5
+    }
+  ],
+  "bids": [
+    {
+      "name": "أفق التقنية",
+      "days": 21,
+      "warranty": 36,
+      "compliant": "yes",
+      "prices": [
+        3100,
+        715,
+        240,
+        1450
+      ],
+      "extra": 400,
+      "declared": 129300
+    },
+    {
+      "name": "مدار الأنظمة",
+      "days": 28,
+      "warranty": 24,
+      "compliant": "yes",
+      "prices": [
+        3290,
+        745,
+        270,
+        1580
+      ],
+      "extra": 450,
+      "declared": 137500
+    },
+    {
+      "name": "نواة للحلول",
+      "days": 42,
+      "warranty": 24,
+      "compliant": "yes",
+      "prices": [
+        3040,
+        680,
+        200,
+        1390
+      ],
+      "extra": 250,
+      "declared": 124800
+    },
+    {
+      "name": "سحابة الأعمال",
+      "days": 25,
+      "warranty": 30,
+      "compliant": "yes",
+      "prices": [
+        3330,
+        770,
+        355,
+        1510
+      ],
+      "extra": 400,
+      "declared": 140600
+    },
+    {
+      "name": "رُكن الرقمية",
+      "days": 30,
+      "warranty": 24,
+      "compliant": "yes",
+      "prices": [
+        3470,
+        805,
+        275,
+        1660
+      ],
+      "extra": 500,
+      "declared": 145300
+    }
+  ]
+}

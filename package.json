@@ -1,0 +1,17 @@
+{
+  "name": "opentender-ai",
+  "version": "0.5.0",
+  "private": true,
+  "description": "A multilingual, local-first bid comparison toolkit for procurement teams",
+  "author": "Ibrahim Alharthi (https://github.com/ibrahimd87)",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "build": "node build.js",
+    "test": "node --test tests/*.test.js",
+    "demo": "node cli/brief.js examples/sample.json"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
